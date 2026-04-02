@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2조 픽 플레이리스트</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            /* 테두리 두께를 크기에 포함시키는 마법의 속성 (나중에 배웁니다!) */
+            box-sizing: border-box; 
+        }
+
+        body {
+            /* 0. 배경색과 기본 폰트 설정, 전체 여백 */
+            padding: 20px;
+        }
+
+        /* 1. 타이포그래피 (h1, h2, .artist-name 등) 폰트, 색상, 크기, 정렬 */
+
+
+        /* 2. 가사 영역 (.lyrics-box) 및 하이라이트 글자(.highlight) 강조 */
+
+
+        /* 3. 목록(#charm-list) 불릿 기호 지우고 예쁘게 꾸미기 */
+
+
+        /* 4. 표(#track-table) 한 줄 테두리(border-collapse), 패딩, 짝수줄 배경색(:nth-child) */
+
+
+        /* 5. 버튼(.listen-btn) 꾸미고 호버(:hover) 효과 넣기 */
+
+    </style>
+</head>
+<body>
+    <header id="album-header">
+        <p class="team-name"><b>프론트엔드 프로그래밍-2조</b></p>
+        <link rel="stylesheet" href="style.css">
+        <h1>CLASSIC MAGAZINE</h1>
+        <div>
+            <b>2조 팀원들의 선택</b>으로 가득 찬 플레이리스트
+        </div>
+    </header>
+
+    <section class="lyrics-section">
+        <h2> MY PICK :: best lyrics</h2>
+        <div class="lyrics-box">
+            <p>I'm almost there, only one more step</p>
+            <p class="highlight">Whoa, left, right, left, right, left</p>
+            <p>I'm movin' on, I got no regrets</p>
+            <p>Whoa, left, right, left, right, left</p>
+        </div>
+    </section>
+
+    <section class="info-section">
+        <h2>✨ 입덕 포인트</h2>
+        <ul id="charm-list">
+            <li>귀에 쏙쏙 박히는 트렌디한 비트와 멜로디</li>
+            <li>당당하고 주체적인 '나'를 외치는 가사</li>
+            <li>멤버들의 완벽한 비주얼과 퍼포먼스</li>
+        </ul>
+    </section>
+
+    <section class="track-section">
+        <h2>🎧 Recommended Playlist</h2>
+        <table id="track-table">
+            <thead>
+                <tr>
+                    <th>Track</th>
+                    <th>Song name</th>
+                    <th>Play Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>01</td>
+                    <td><a href="https://youtu.be/-SLb6BdCHlE?si=XNW1MORafF_kSlG2"target="_blank">Sulk</td>
+                    <td>3:42</td>
+                </tr>
+                <tr>
+                    <td>02</td>
+                    <td><a href="https://youtu.be/z-eg-bBCQJM?si=1fBGzDZcgoVX-VP6"target="_blank"></a>Left Right Left</td>
+                    <td>3:26</td>
+                </tr>
+                <tr>
+                    <td>03</td>
+                    <td><a href="https://youtu.be/RgKAFK5djSk?si=IS9cDYscS95HG0mX"target="_blank"></a>See You Again</td>
+                    <td>3:57</td>
+                </tr>
+                <tr>
+                    <td>04</td>
+                    <td><a href="https://youtu.be/9voN0gkdlS4?si=_OGD0EsZAKIZWDzp"target="_blank"></a>I Don't Think That I Like Her</td>
+                    <td>3:09</td>
+                </tr>
+                <tr>
+                    <td>05</td>
+                    <td><a href="https://youtu.be/SlPhMPnQ58k?si=GSLf5NQWr37KA2sw"target="_blank"></a>Memories</td>
+                    <td>3:16</td>
+                </tr>
+                <tr>
+                    <td>06</td>
+                    <td><a href="https://youtu.be/TBXQu8ORnBQ?si=Et3iM89hqzLZpqui"target="_blank"></a>Dangerously</td>
+                    <td>3:23</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer id="album-footer">
+        <button class="listen-btn"><strong style="color:#ff1493">Go to streaming</strong></button>
+    </footer>
+</body>
+</html>

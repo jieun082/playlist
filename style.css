@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*{
+    font-family: 'Playfair Display', 'Nanum Gothic';
+}
+
+body {
+    background: #c0c0c0;
+    padding: 20px;
+}
+h1{
+    text-align: center;
+    color: #ffffff;
+    background-color: #ff1493;
+    font-size: 36px;
+    font-weight: 900;
+    padding: 100;
+}
+
+h2{
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
+
+div{
+    font-weight: bold;
+    font-weight: 400;
+}
+
+#track-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border-bottom: 1px solid #000000;
+}
+
+footer{
+    text-align: right;
+}
